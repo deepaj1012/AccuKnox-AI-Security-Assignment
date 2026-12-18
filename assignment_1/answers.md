@@ -4,7 +4,7 @@
 My strongest available Python work is the Python code developed for this assignment. It demonstrates REST API integration, JSON handling, CSV processing, SQLite database operations and data visualization.
 
 GitHub link:
-[Python Assignment Code](https://github.com/YOUR-USERNAME/AccuKnox-AI-Security-Assignment/tree/main/assignment_1)
+[Python Assignment Code](https://github.com/deepaj1012/AccuKnox-AI-Security-Assignment/tree/main/assignment_1)
 
 ## Question 5: Most Complex Database Code
 
